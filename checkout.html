@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KASRA — Checkout</title>
+<meta name="description" content="KASRA checkout — cash on delivery across Egypt.">
+<meta name="theme-color" content="#0A0A0B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A0A0B'/%3E%3Ctext x='16' y='23' font-family='Helvetica,Arial' font-size='19' font-weight='bold' fill='%23EFE8DE' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/Archivo-900-latin.woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="checkout">
+
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<nav class="nav is-solid" id="nav">
+  <a class="brand" href="index.html">KASRA<span>.</span></a>
+  <div class="nav-right">
+    <a class="nav-link hide-mobile" href="index.html#collection">SHOP</a>
+    <button class="nav-link bag-btn" data-cart-open>BAG <span class="bag-count" id="bag-count">0</span></button>
+  </div>
+</nav>
+
+<main class="checkout" id="checkout">
+  <div style="padding:0 var(--pad)">
+    <div class="co-head">
+      <div>
+        <span class="label">KASRA / CHECKOUT</span>
+        <h1 class="co-title">CHECKOUT</h1>
+      </div>
+      <div style="text-align:right">
+        <span class="label">ORDER TOTAL</span>
+        <div class="pdp-price" id="co-total" style="margin:6px 0 0">0 EGP</div>
+      </div>
+    </div>
+
+    <div class="co-grid">
+      <form id="co-form" novalidate>
+        <div class="co-block">
+          <div class="co-block-head"><span class="label">01</span><h2>CONTACT</h2></div>
+          <div class="field">
+            <label for="f-name">FULL NAME</label>
+            <input id="f-name" name="name" required placeholder="Your full name" autocomplete="name">
+          </div>
+          <div class="two">
+            <div class="field">
+              <label for="f-phone">PHONE</label>
+              <input id="f-phone" name="phone" type="tel" required placeholder="01X XXXX XXXX" autocomplete="tel" inputmode="tel">
+            </div>
+            <div class="field">
+              <label for="f-email">EMAIL (OPTIONAL)</label>
+              <input id="f-email" name="email" type="email" placeholder="you@email.com" autocomplete="email">
+            </div>
+          </div>
+        </div>
+
+        <div class="co-block">
+          <div class="co-block-head"><span class="label">02</span><h2>SHIPPING</h2></div>
+          <div class="field">
+            <label for="f-address">ADDRESS</label>
+            <input id="f-address" name="address" required placeholder="Street, building, apartment" autocomplete="street-address">
+          </div>
+          <div class="two">
+            <div class="field">
+              <label for="f-city">GOVERNORATE</label>
+              <select id="f-city" name="city" required>
+                <option value="">Select</option>
+                <option>Alexandria</option>
+                <option>Cairo</option>
+                <option>Giza</option>
+                <option>Dakahlia</option>
+                <option>Sharqia</option>
+                <option>Port Said</option>
+                <option>Red Sea</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-note">DELIVERY NOTE (OPTIONAL)</label>
+              <input id="f-note" name="note" placeholder="Landmark, best time to call">
+            </div>
+          </div>
+        </div>
+
+        <div class="co-block">
+          <div class="co-block-head"><span class="label">03</span><h2>PAYMENT</h2></div>
+          <div class="pay">
+            <label class="pay-opt on">
+              <input type="radio" name="pay" value="cod" checked>
+              <span>CASH ON DELIVERY<small>Pay the courier when your order arrives. No card needed.</small></span>
+            </label>
+            <label class="pay-opt">
+              <input type="radio" name="pay" value="instapay">
+              <span>INSTAPAY TRANSFER<small>We send the details on the confirmation call.</small></span>
+            </label>
+          </div>
+        </div>
+
+        <button class="btn btn-solid btn-block" type="submit" style="margin-top:6px">PLACE ORDER</button>
+        <p class="label" style="margin-top:14px;line-height:1.8">BY PLACING THE ORDER YOU AGREE TO OUR SHIPPING &amp; EXCHANGE TERMS. WE CALL EVERY ORDER BEFORE DISPATCH.</p>
+      </form>
+
+      <aside>
+        <div class="summary" id="co-summary"></div>
+        <div id="co-done"></div>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<footer style="margin-top:clamp(40px,8vh,90px)">
+  <div class="foot-bottom" style="border-top:0;padding-top:0">
+    <span class="label">© 2026 KASRA — CAIRO</span>
+    <a class="label" href="index.html" style="text-decoration:underline;text-underline-offset:3px">BACK TO THE DROP</a>
+  </div>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping bag">
+  <div class="drawer-head">
+    <span class="drawer-title">YOUR BAG <span id="drawer-count" style="color:var(--ember)">0</span></span>
+    <button class="drawer-close" data-cart-close>CLOSE ✕</button>
+  </div>
+  <div class="drawer-body" id="drawer-body"></div>
+  <div class="drawer-foot" id="drawer-foot"></div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/products.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
