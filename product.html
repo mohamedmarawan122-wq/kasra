@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KASRA — Product</title>
+<meta name="description" content="KASRA Drop 01 piece.">
+<meta name="theme-color" content="#0A0A0B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A0A0B'/%3E%3Ctext x='16' y='23' font-family='Helvetica,Arial' font-size='19' font-weight='bold' fill='%23EFE8DE' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/Archivo-900-latin.woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="product">
+
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<nav class="nav is-solid" id="nav">
+  <a class="brand" href="index.html">KASRA<span>.</span></a>
+  <div class="nav-right">
+    <a class="nav-link hide-mobile" href="index.html#collection">SHOP</a>
+    <a class="nav-link hide-mobile" href="index.html#lookbook">LOOKBOOK</a>
+    <button class="nav-link bag-btn" data-cart-open>BAG <span class="bag-count" id="bag-count">0</span></button>
+    <button class="nav-link" id="menu-open">MENU</button>
+  </div>
+</nav>
+
+<div class="menu" id="menu">
+  <button class="menu-close" id="menu-close">CLOSE ✕</button>
+  <div class="menu-links">
+    <a href="index.html#collection"><i>01</i>SHOP</a>
+    <a href="index.html#lookbook"><i>02</i>LOOKBOOK</a>
+    <a href="index.html#manifesto"><i>03</i>ABOUT</a>
+    <a href="checkout.html"><i>04</i>CHECKOUT</a>
+  </div>
+  <div class="menu-foot">
+    <span class="label">KASRA / CAIRO / SS26</span>
+    <span class="label">STUDIO@KASRA-EG.COM</span>
+  </div>
+</div>
+
+<main class="pdp">
+  <div class="crumbs" id="pdp-crumbs" style="padding-left:var(--pad);padding-right:var(--pad)"></div>
+  <div class="pdp-grid" id="pdp" style="padding:0 var(--pad)">
+    <div class="gallery">
+      <div class="gallery-main" id="gallery-main"></div>
+      <div class="gallery-thumbs" id="gallery-thumbs"></div>
+    </div>
+    <div class="pdp-info">
+      <span class="label" id="pdp-badge"></span>
+      <h1 class="pdp-name" id="pdp-name"></h1>
+      <div class="pdp-price" id="pdp-price"></div>
+      <p class="pdp-short" id="pdp-short"></p>
+
+      <div class="opt-label">
+        <span class="label">SELECT SIZE</span>
+        <a class="label" href="#pdp-details" style="text-decoration:underline;text-underline-offset:3px">SIZE GUIDE</a>
+      </div>
+      <div class="sizes" id="pdp-sizes"></div>
+      <div class="stock-note" id="stock-note"></div>
+
+      <div class="pdp-actions">
+        <button class="btn btn-solid btn-block" id="add-btn" disabled>ADD TO BAG</button>
+      </div>
+      <p class="label" style="margin-top:12px">FREE SHIPPING OVER 2,500 EGP — CASH ON DELIVERY</p>
+
+      <div class="acc" id="pdp-details">
+        <details open>
+          <summary>FABRIC &amp; CONSTRUCTION <i>+</i></summary>
+          <p id="pdp-fabric"></p>
+        </details>
+        <details>
+          <summary>FIT <i>+</i></summary>
+          <p id="pdp-fit"></p>
+        </details>
+        <details>
+          <summary>CARE <i>+</i></summary>
+          <p id="pdp-care"></p>
+        </details>
+        <details>
+          <summary>SHIPPING &amp; RETURNS <i>+</i></summary>
+          <p>2–4 working days across Egypt, cash on delivery. Free over 2,500 EGP. Size exchanges within 14 days, unworn with tags.</p>
+        </details>
+      </div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="sec-head">
+      <div class="sec-head-row">
+        <span class="label">MORE FROM DROP 01</span>
+        <a class="label" href="index.html#collection" style="text-decoration:underline;text-underline-offset:3px">VIEW ALL SIX</a>
+      </div>
+    </div>
+    <div class="grid-products" id="related"></div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot-top">
+    <div class="foot-col">
+      <span class="label">KASRA / CAIRO</span>
+      <p style="max-width:34ch;color:#BDB6AC;font-size:13.5px;line-height:1.65">Heavyweight streetwear, cut and finished in Egypt. Sizing questions? Write to us, a human answers.</p>
+      <a class="btn" href="mailto:studio@kasra-eg.com" style="align-self:flex-start;margin-top:8px">STUDIO@KASRA-EG.COM</a>
+    </div>
+    <div class="foot-col">
+      <span class="label">SHOP</span>
+      <a href="index.html#collection">DROP 01</a>
+      <a href="product.html?id=void-hoodie">VOID HOODIE</a>
+      <a href="product.html?id=shell-jacket">SHELL JACKET</a>
+      <a href="product.html?id=loom-knit">LOOM KNIT</a>
+    </div>
+    <div class="foot-col">
+      <span class="label">HELP</span>
+      <a href="checkout.html">CHECKOUT</a>
+      <a href="index.html#work">SHIPPING &amp; RETURNS</a>
+      <a href="index.html#collection">SIZE GUIDE</a>
+    </div>
+  </div>
+  <div class="foot-word" aria-hidden="true">KASRA</div>
+  <div class="foot-bottom">
+    <span class="label">© 2026 KASRA — ALL RIGHTS RESERVED</span>
+    <span class="label">INSTAGRAM / TIKTOK / CAIRO</span>
+  </div>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping bag">
+  <div class="drawer-head">
+    <span class="drawer-title">YOUR BAG <span id="drawer-count" style="color:var(--ember)">0</span></span>
+    <button class="drawer-close" data-cart-close>CLOSE ✕</button>
+  </div>
+  <div class="drawer-body" id="drawer-body"></div>
+  <div class="drawer-foot" id="drawer-foot"></div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/products.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
