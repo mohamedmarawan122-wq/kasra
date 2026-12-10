@@ -456,7 +456,8 @@
           '</div>' +
           '<div style="margin-top:26px"><a class="btn" href="index.html#collection">BACK TO THE DROP</a></div>' +
           '</div>';
-        document.querySelector('.co-grid').style.display = 'none';
+        document.querySelector('#co-form').style.display = 'none';
+        document.querySelector('#co-summary').style.display = 'none';
         document.querySelector('.co-head').style.display = 'none';
         writeCart([]);
         window.scrollTo(0, 0);
